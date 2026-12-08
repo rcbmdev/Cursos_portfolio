@@ -187,7 +187,7 @@
         el("span", { class: "card__cat", text: c.catNome }),
         el("h3", { class: "card__title", text: c.titulo }),
         el("span", { class: "card__meta" }, el("span", { class: "stars", "aria-hidden": "true", text: "★" }), textoNota(c)),
-        el("a", { class: "card__cta", href: c.link, target: "_blank", rel: "noopener", "aria-label": `${c.titulo}: ver com desconto na Udemy` }, "Quero ", el("span", { class: "card__cta-extra", text: "com " }), "desconto")
+        el("a", { class: "card__cta", href: c.link, target: "_blank", rel: "noopener", "aria-label": `${c.titulo}: ver com desconto na Udemy` }, el("span", null, "Quero ", el("span", { class: "card__cta-extra", text: "com " }), "desconto"))
       )
     );
     return art;
