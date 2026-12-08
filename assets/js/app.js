@@ -180,7 +180,6 @@
     const art = el("article", { class: "card", style: `animation-delay:${Math.min(i, 10) * 40}ms` },
       el("div", { class: "card__media" },
         imagem(c, { width: "480", height: "270", loading: i < 5 ? "eager" : "lazy" }),
-        el("span", { class: "card__tag", text: "CUPOM APLICADO" }),
         c.lang ? el("span", { class: "card__lang", text: c.lang }) : null,
         el("span", { class: "card__rank", text: `#${c.posicao}` })
       ),
