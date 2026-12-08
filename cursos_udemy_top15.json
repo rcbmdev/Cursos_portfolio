@@ -1,0 +1,249 @@
+{
+  "instrutor": "Rodrigo Macedo",
+  "perfil": "https://www.udemy.com/user/rodrigomacedo5/",
+  "coletado_em": "2026-12-08",
+  "fonte": "Seção 'Todos os cursos' do perfil, na ordem exibida pela Udemy",
+  "total": 15,
+  "cursos": [
+    {
+      "posicao": 1,
+      "id": 6930061,
+      "titulo": "Formação Claude Code 2026: IA com Claude e Cowork",
+      "subtitulo": "Domine Claude Code, Cowork e Cursor para desenvolver agentes de IA e automatizar processos de forma eficiente",
+      "url": "https://www.udemy.com/course/formacao-desenvolvedor-ia-com-agentes-claude-code-e-codex/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 2606,
+      "imagem": {
+        "arquivo_local": "imagens/01_formacao-desenvolvedor-ia-com-agentes-claude-code-e-codex.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6930061_89a4_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6930061_89a4_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6930061_89a4_5.jpg"
+      }
+    },
+    {
+      "posicao": 2,
+      "id": 6783577,
+      "titulo": "Formação Engenheiro de IA Generativa 2026: IA na Prática",
+      "subtitulo": "Torne-se expert em IA Generativa: Python, OpenAI, Gemini, HuggingFace, LangChain, N8N, Langgraph, Cursor, MCP e mais!",
+      "url": "https://www.udemy.com/course/formacao-engenheiro-de-ia-generativa-ia-na-pratica/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 1638,
+      "imagem": {
+        "arquivo_local": "imagens/02_formacao-engenheiro-de-ia-generativa-ia-na-pratica.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6783577_640f_6.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6783577_640f_6.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6783577_640f_6.jpg"
+      }
+    },
+    {
+      "posicao": 3,
+      "id": 6516883,
+      "titulo": "Formação Automação com Inteligência Artificial 2026 com n8n",
+      "subtitulo": "Aprenda a criar automações inteligentes e agentes de IA para negócios, integrar APIs, usar IA generativa",
+      "url": "https://www.udemy.com/course/automacao-e-criacao-de-agentes-de-ia-com-n8n-n8n-completo/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 2470,
+      "imagem": {
+        "arquivo_local": "imagens/03_automacao-e-criacao-de-agentes-de-ia-com-n8n-n8n-completo.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6516883_936d_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6516883_936d_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6516883_936d_3.jpg"
+      }
+    },
+    {
+      "posicao": 4,
+      "id": 6450637,
+      "titulo": "Crie Rápido Agentes de IA Do Zero ao Avançado - AI Agents",
+      "subtitulo": "Domine as principais ferramentas de criação de Agentes de IA: CrewAI, LangGraph, LangChain e N8N. Automação com IA",
+      "url": "https://www.udemy.com/course/desenvolvimento-de-agentes-de-ia-do-zero-ao-avancado/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 1200,
+      "imagem": {
+        "arquivo_local": "imagens/04_desenvolvimento-de-agentes-de-ia-do-zero-ao-avancado.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6450637_d1fe_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6450637_d1fe_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6450637_d1fe_4.jpg"
+      }
+    },
+    {
+      "posicao": 5,
+      "id": 7316685,
+      "titulo": "Formação Claude Code, Codex e OpenClaw: Apps e Agentes 24/7",
+      "subtitulo": "5 cursos em 1: do primeiro comando ao deploy com SDD, OpenCode e Jev, a IA no seu WhatsApp, e qual agente usar e quando",
+      "url": "https://www.udemy.com/course/agent-harness-coding-agentes-ia/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 31,
+      "imagem": {
+        "arquivo_local": "imagens/05_agent-harness-coding-agentes-ia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7316685_4203.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7316685_4203.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7316685_4203.jpg"
+      }
+    },
+    {
+      "posicao": 6,
+      "id": 6369537,
+      "titulo": "Análise de Dados com Python e Pandas: do Zero ao Dashboard",
+      "subtitulo": "Domine a Análise de Dados: De Numpy e Pandas a Streamlit e Bancos de Dados, tudo com Python na prática!",
+      "url": "https://www.udemy.com/course/analise-de-dados-com-python-e-pandas/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 322,
+      "imagem": {
+        "arquivo_local": "imagens/06_analise-de-dados-com-python-e-pandas.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6369537_343d_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6369537_343d_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6369537_343d_5.jpg"
+      }
+    },
+    {
+      "posicao": 7,
+      "id": 6066227,
+      "titulo": "Python Desenvolvedor 2026 Do Zero a Inteligência Artificial",
+      "subtitulo": "Projetos Práticos com Python: Flask, FastAPI, Django, Streamlit e Flet, Django Rest Framework, LLMs e muito mais",
+      "url": "https://www.udemy.com/course/python-desenvolvedor-do-zero-ao-avancado-projetos-praticos/",
+      "idioma": "pt_BR",
+      "nota": 4.7,
+      "avaliacoes": 1119,
+      "imagem": {
+        "arquivo_local": "imagens/07_python-desenvolvedor-do-zero-ao-avancado-projetos-praticos.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6066227_067e_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6066227_067e_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6066227_067e_5.jpg"
+      }
+    },
+    {
+      "posicao": 8,
+      "id": 7227655,
+      "titulo": "Formação LLM Local: Ollama, LM Studio e Hugging Face",
+      "subtitulo": "Execute modelos de IA gratuitamente e com privacidade: Ollama, LM Studio, Hugging Face, RAG, embeddings e muito mais",
+      "url": "https://www.udemy.com/course/ollama-lm-studio-hugging-face-llm-local-ia/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 56,
+      "imagem": {
+        "arquivo_local": "imagens/08_ollama-lm-studio-hugging-face-llm-local-ia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7227655_f9ca_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7227655_f9ca_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7227655_f9ca_3.jpg"
+      }
+    },
+    {
+      "posicao": 9,
+      "id": 6814103,
+      "titulo": "Formação Desenvolvedor IA No Code: Lovable, n8n, Supabase",
+      "subtitulo": "Do Zero ao Full-Stack (No Code): Domine a criação de Frontends (Lovable), Backends (Supabase) e Automações (n8n) de IA",
+      "url": "https://www.udemy.com/course/formacao-desenvolvedor-ia-full-stack-lovable-n8n-supabase/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 316,
+      "imagem": {
+        "arquivo_local": "imagens/09_formacao-desenvolvedor-ia-full-stack-lovable-n8n-supabase.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6814103_40fb_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6814103_40fb_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6814103_40fb_3.jpg"
+      }
+    },
+    {
+      "posicao": 10,
+      "id": 7305781,
+      "titulo": "Spec Driven Development (SDD) na Prática com Claude Code",
+      "subtitulo": "Aprenda SDD construindo dois projetos reais, em Python e JavaScript, do zero com o Claude Code",
+      "url": "https://www.udemy.com/course/spec-driven-development-sdd-na-pratica-com-claude-code/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 34,
+      "imagem": {
+        "arquivo_local": "imagens/10_spec-driven-development-sdd-na-pratica-com-claude-code.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7305781_7f17_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7305781_7f17_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7305781_7f17_4.jpg"
+      }
+    },
+    {
+      "posicao": 11,
+      "id": 7255323,
+      "titulo": "Formación LLM Local: Ollama, LM Studio y Hugging Face",
+      "subtitulo": "Ejecuta modelos de IA gratis y con privacidad: open source, Python, RAG, embeddings y modelos multimodales.",
+      "url": "https://www.udemy.com/course/llm-local-ollama-lm-studio-hugging-face/",
+      "idioma": "es_LA",
+      "nota": 4.3,
+      "avaliacoes": 33,
+      "imagem": {
+        "arquivo_local": "imagens/11_llm-local-ollama-lm-studio-hugging-face.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7255323_3c24_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7255323_3c24_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7255323_3c24_4.jpg"
+      }
+    },
+    {
+      "posicao": 12,
+      "id": 6586827,
+      "titulo": "LangGraph: Crie Agentes de IA e Apps com LLMs",
+      "subtitulo": "Aprenda a orquestrar LLMs com LangGraph, LangSmith e agentes personalizados baseados em grafos.",
+      "url": "https://www.udemy.com/course/langgraph-crie-agentes-de-ia-e-apps-com-llms/",
+      "idioma": "pt_BR",
+      "nota": 4.8,
+      "avaliacoes": 200,
+      "imagem": {
+        "arquivo_local": "imagens/12_langgraph-crie-agentes-de-ia-e-apps-com-llms.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6586827_3aab_6.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6586827_3aab_6.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6586827_3aab_6.jpg"
+      }
+    },
+    {
+      "posicao": 13,
+      "id": 4805220,
+      "titulo": "Técnicas de Invasão com Kali Linux",
+      "subtitulo": "Utilize Kali Linux na prática com Nmap, OWASP, Hydra, Metasploit, Dirb, Wireshark + 3 laboratórios completos",
+      "url": "https://www.udemy.com/course/tecnicas-de-invasao-com-kali-linux/",
+      "idioma": "pt_BR",
+      "nota": 4.8,
+      "avaliacoes": 454,
+      "imagem": {
+        "arquivo_local": "imagens/13_tecnicas-de-invasao-com-kali-linux.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/4805220_16da_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/4805220_16da_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/4805220_16da_5.jpg"
+      }
+    },
+    {
+      "posicao": 14,
+      "id": 6700905,
+      "titulo": "Aprenda Python do Zero Criando 10 Projetos de IA Generativa",
+      "subtitulo": "Construa Aplicações Inteligentes com Python, IA Generativa e as Principais APIs do Mercado (OpenAI, DeepSeek)",
+      "url": "https://www.udemy.com/course/aprenda-python-do-zero-criando-projetos-de-ia-generativa/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 130,
+      "imagem": {
+        "arquivo_local": "imagens/14_aprenda-python-do-zero-criando-projetos-de-ia-generativa.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6700905_c649_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6700905_c649_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6700905_c649_3.jpg"
+      }
+    },
+    {
+      "posicao": 15,
+      "id": 7359895,
+      "titulo": "OpenAI Dots: Agente de IA no ChatGPT que Trabalha por Você",
+      "subtitulo": "Transforme o ChatGPT num assistente pessoal que cuida de emails, agenda e pesquisas, com segurança e sem programar",
+      "url": "https://www.udemy.com/course/openai-dots/",
+      "idioma": "pt_BR",
+      "nota": 4.9,
+      "avaliacoes": 15,
+      "imagem": {
+        "arquivo_local": "imagens/15_openai-dots.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7359895_434f.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7359895_434f.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7359895_434f.jpg"
+      }
+    }
+  ]
+}

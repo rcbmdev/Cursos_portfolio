@@ -1,0 +1,689 @@
+{
+  "instrutor": "Rodrigo Macedo",
+  "perfil": "https://www.udemy.com/user/rodrigomacedo5/",
+  "coletado_em": "2026-12-08",
+  "fonte": "Posições 16–30: ordem do carrossel 'Todos os cursos' (que termina no 30º). Posições 31–55: demais cursos do perfil, via API da Udemy, ordenados por número de avaliações.",
+  "total": 40,
+  "cursos": [
+    {
+      "posicao": 16,
+      "id": 7340503,
+      "titulo": "OpenCode: Agente de Código Grátis com IA Local",
+      "subtitulo": "A alternativa open source ao Claude Code: use Ollama, OpenAI ou Anthropic e crie um app de desktop do zero",
+      "url": "https://www.udemy.com/course/opencode-agente-de-codigo/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 6,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/16_opencode-agente-de-codigo.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7340503_f62a.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7340503_f62a.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7340503_f62a.jpg"
+      }
+    },
+    {
+      "posicao": 17,
+      "id": 6557675,
+      "titulo": "CrewAI: Crie Multi-Agentes de IA Do Zero ao Avançado",
+      "subtitulo": "Construa sistemas Multi-Agents com YAML | Integração com Tools | Deploy no CrewAI Enterprise | Projetos completos",
+      "url": "https://www.udemy.com/course/crewai-crie-sistemas-multi-agents-do-zero-ao-avancado/",
+      "idioma": "pt_BR",
+      "nota": 4.4,
+      "avaliacoes": 157,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/17_crewai-crie-sistemas-multi-agents-do-zero-ao-avancado.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6557675_03b7_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6557675_03b7_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6557675_03b7_4.jpg"
+      }
+    },
+    {
+      "posicao": 18,
+      "id": 6380351,
+      "titulo": "Langchain: Crie Agentes de IA e Apps com LLMs e LlamaIndex",
+      "subtitulo": "Domine OpenAI, LangChain, LlamaIndex, Groq, RAG, N8N, Modelos LLMs, HuggingFace e a Criação de Agentes Inteligentes",
+      "url": "https://www.udemy.com/course/langchain-desenvolva-agentes-e-aplicacoes-ia-com-llms/",
+      "idioma": "pt_BR",
+      "nota": 4.7,
+      "avaliacoes": 292,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/18_langchain-desenvolva-agentes-e-aplicacoes-ia-com-llms.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6380351_2461_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6380351_2461_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6380351_2461_3.jpg"
+      }
+    },
+    {
+      "posicao": 19,
+      "id": 7349275,
+      "titulo": "Spec Driven Development (SDD) com OpenSpec e OpenCode",
+      "subtitulo": "Pare de “vibe codar”: aprenda a especificar antes de gerar código e conduza coding agents com previsibilidade",
+      "url": "https://www.udemy.com/course/spec-driven-development-openspec-opencode/",
+      "idioma": "pt_BR",
+      "nota": 3.6,
+      "avaliacoes": 7,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/19_spec-driven-development-openspec-opencode.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7349275_73f9_2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7349275_73f9_2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7349275_73f9_2.jpg"
+      }
+    },
+    {
+      "posicao": 20,
+      "id": 7309981,
+      "titulo": "Ollama: Run Local LLMs Offline and Privately for Free",
+      "subtitulo": "From Ollama setup to your own local AI on an 8 GB laptop with no GPU. Hugging Face, Python, RAG and embeddings",
+      "url": "https://www.udemy.com/course/ollama-local-llm-hugging-face-rag-python/",
+      "idioma": "en_US",
+      "nota": 3.8,
+      "avaliacoes": 14,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/20_ollama-local-llm-hugging-face-rag-python.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7309981_ce5c_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7309981_ce5c_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7309981_ce5c_3.jpg"
+      }
+    },
+    {
+      "posicao": 21,
+      "id": 6677569,
+      "titulo": "Crie Agentes de IA no WhatsApp com N8N e Evolution API",
+      "subtitulo": "Automatize de Forma Rápida e Eficiente: Integrando WhatsApp e Telegram com n8n e Evolution API",
+      "url": "https://www.udemy.com/course/n8n-automacao-facil-e-rapida-de-whatsapp-e-telegram-com-n8n/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 278,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/21_n8n-automacao-facil-e-rapida-de-whatsapp-e-telegram-com-n8n.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6677569_ddd6_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6677569_ddd6_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6677569_ddd6_3.jpg"
+      }
+    },
+    {
+      "posicao": 22,
+      "id": 7340511,
+      "titulo": "Ollama: Lokale LLMs offline, privat und kostenlos nutzen",
+      "subtitulo": "Von Ollama bis zur eigenen lokalen KI auf einem 8 GB Laptop ohne GPU. Hugging Face, Python, RAG und Embeddings",
+      "url": "https://www.udemy.com/course/ollama-lokale-llm-hugging-face-rag-python/",
+      "idioma": "de_DE",
+      "nota": 4.3,
+      "avaliacoes": 3,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/22_ollama-lokale-llm-hugging-face-rag-python.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7340511_d1e3_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7340511_d1e3_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7340511_d1e3_3.jpg"
+      }
+    },
+    {
+      "posicao": 23,
+      "id": 7340509,
+      "titulo": "Ollama : Exécutez des LLM en local, hors ligne et gratuit",
+      "subtitulo": "De l'installation d'Ollama à votre IA locale sur un laptop 8 Go sans GPU. Hugging Face, Python, RAG et embeddings",
+      "url": "https://www.udemy.com/course/ollama-llm-local-hugging-face-rag-python/",
+      "idioma": "fr_FR",
+      "nota": 5.0,
+      "avaliacoes": 1,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/23_ollama-llm-local-hugging-face-rag-python.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7340509_59b2_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7340509_59b2_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7340509_59b2_5.jpg"
+      }
+    },
+    {
+      "posicao": 24,
+      "id": 6718925,
+      "titulo": "Aprenda Rápido Automação e Vibe Coding com n8n e Lovable",
+      "subtitulo": "Domine o n8n (backend) e o Lovable (frontend) Criando Aplicações Reais e Automatizadas. Desenvolva 4 projetos completos.",
+      "url": "https://www.udemy.com/course/aprenda-rapido-automacao-e-vibe-coding-com-n8n-e-lovable/",
+      "idioma": "pt_PT",
+      "nota": 4.6,
+      "avaliacoes": 133,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/24_aprenda-rapido-automacao-e-vibe-coding-com-n8n-e-lovable.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6718925_e788_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6718925_e788_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6718925_e788_3.jpg"
+      }
+    },
+    {
+      "posicao": 25,
+      "id": 7294657,
+      "titulo": "IA Generativa para Analistas de SOC: Do Alerta ao Relatório",
+      "subtitulo": "Aplique IA generativa em alertas, incidentes, threat intel e relatórios, com o analista no controle",
+      "url": "https://www.udemy.com/course/ia-generativa-chatgpt-para-analistas-de-soc/",
+      "idioma": "pt_BR",
+      "nota": 4.7,
+      "avaliacoes": 8,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/25_ia-generativa-chatgpt-para-analistas-de-soc.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7294657_0648.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7294657_0648.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7294657_0648.jpg"
+      }
+    },
+    {
+      "posicao": 26,
+      "id": 6531167,
+      "titulo": "Domine a Programação com IA. Cursor AI do Zero",
+      "subtitulo": "Explorando Chat, Agentes e LLMs: Tornando-se um Especialista em Cursor AI | Desenvolva 7 Projetos Práticos",
+      "url": "https://www.udemy.com/course/dominando-cursor-ai-chat-agents-mcp-llm/",
+      "idioma": "pt_BR",
+      "nota": 4.4,
+      "avaliacoes": 226,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/26_dominando-cursor-ai-chat-agents-mcp-llm.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6531167_af91_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6531167_af91_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6531167_af91_5.jpg"
+      }
+    },
+    {
+      "posicao": 27,
+      "id": 7035657,
+      "titulo": "IA Generativa e Cibersegurança: Riscos, Ataques e Defesa",
+      "subtitulo": "Ataques modernos, novas vulnerabilidades e estratégias de defesa com IA",
+      "url": "https://www.udemy.com/course/ia-generativa-e-ciberseguranca-riscos-ataques-e-defesa/",
+      "idioma": "pt_PT",
+      "nota": 4.5,
+      "avaliacoes": 43,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/27_ia-generativa-e-ciberseguranca-riscos-ataques-e-defesa.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7035657_99cf.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7035657_99cf.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7035657_99cf.jpg"
+      }
+    },
+    {
+      "posicao": 28,
+      "id": 7165529,
+      "titulo": "Codex: Programação Assistida por IA do Zero ao Avançado",
+      "subtitulo": "Domine o Codex da OpenAI: Crie projetos reais com desenvolvimento assistido por IA",
+      "url": "https://www.udemy.com/course/codex-programacao-assistida-por-ia/",
+      "idioma": "pt_PT",
+      "nota": 4.4,
+      "avaliacoes": 44,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/28_codex-programacao-assistida-por-ia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7165529_3577.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7165529_3577.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7165529_3577.jpg"
+      }
+    },
+    {
+      "posicao": 29,
+      "id": 6541035,
+      "titulo": "MCP & FastMCP: Do Zero a 3 Projetos. Integração com Cursor",
+      "subtitulo": "Conecte, Implemente: Domine Servidores MCP, Clientes MCP, Ferramentas. Desenvolva 3 projetos completos com OpenAI e MCP",
+      "url": "https://www.udemy.com/course/mcp-rapido-e-pratico-tudo-que-voce-precisa-saber-em-1-dia/",
+      "idioma": "pt_BR",
+      "nota": 4.4,
+      "avaliacoes": 128,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/29_mcp-rapido-e-pratico-tudo-que-voce-precisa-saber-em-1-dia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6541035_7669_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6541035_7669_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6541035_7669_4.jpg"
+      }
+    },
+    {
+      "posicao": 30,
+      "id": 6486511,
+      "titulo": "Python do Zero à Automação com N8N",
+      "subtitulo": "Automação Completa com Python: Automatize Emails, Web, Planilhas, Visão Computacional, LLMs e Mais",
+      "url": "https://www.udemy.com/course/python-do-zero-a-automacao-com-n8n/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 237,
+      "origem_da_ordem": "carrossel do perfil",
+      "imagem": {
+        "arquivo_local": "imagens/30_python-do-zero-a-automacao-com-n8n.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6486511_a9ba_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6486511_a9ba_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6486511_a9ba_5.jpg"
+      }
+    },
+    {
+      "posicao": 31,
+      "id": 4641184,
+      "titulo": "Desenvolvimento Web com Flask",
+      "subtitulo": "Crie aplicações web em Python com o Flask usando as melhores práticas",
+      "url": "https://www.udemy.com/course/desenvolvimento-web-com-flask/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 581,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/31_desenvolvimento-web-com-flask.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/4641184_ab7b_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/4641184_ab7b_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/4641184_ab7b_5.jpg"
+      }
+    },
+    {
+      "posicao": 32,
+      "id": 6465285,
+      "titulo": "Agentes de IA - Princípios e Fundamentos",
+      "subtitulo": "Aprenda, de forma rápida e direta, o que são Agentes de IA e seu impacto no futuro do trabalho e das organizações.",
+      "url": "https://www.udemy.com/course/agentes-de-ia/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 566,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/32_agentes-de-ia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6465285_0acc_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6465285_0acc_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6465285_0acc_3.jpg"
+      }
+    },
+    {
+      "posicao": 33,
+      "id": 5389410,
+      "titulo": "Desenvolvendo Dashboards no Python com Streamlit e Dash",
+      "subtitulo": "Desenvolva Dashboards Profissionais com Streamlit e Dash a partir do zero e com deploy utilizando as melhores práticas",
+      "url": "https://www.udemy.com/course/desenvolvendo-dashboards-em-python/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 327,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/33_desenvolvendo-dashboards-em-python.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/5389410_f9fe_2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/5389410_f9fe_2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/5389410_f9fe_2.jpg"
+      }
+    },
+    {
+      "posicao": 34,
+      "id": 6635533,
+      "titulo": "Gemini Prático - Crie Apps, Vídeos com Veo 3 e Gemini CLI",
+      "subtitulo": "Da ideia à execução: Gemini CLI, Canvas para apps, Veo 3 e Flow para vídeos, Whisk para imagens — tudo com praticidade",
+      "url": "https://www.udemy.com/course/gemini-pratico-crie-apps-jogos-videos-com-canvas-e-veo-3/",
+      "idioma": "pt_BR",
+      "nota": 4.4,
+      "avaliacoes": 198,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/34_gemini-pratico-crie-apps-jogos-videos-com-canvas-e-veo-3.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6635533_92f4_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6635533_92f4_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6635533_92f4_4.jpg"
+      }
+    },
+    {
+      "posicao": 35,
+      "id": 6483045,
+      "titulo": "Desenvolvedor Go (Golang) - Aprenda a partir do Zero",
+      "subtitulo": "Aprenda Go (Golang) em Profundidade: Fundamentos, Funções, Pacotes, Banco de Dados e APIs. Lançado em 2025.",
+      "url": "https://www.udemy.com/course/go-golang-desenvolvedor-do-zero-ao-avancado/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 126,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/35_go-golang-desenvolvedor-do-zero-ao-avancado.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6483045_9bc0_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6483045_9bc0_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6483045_9bc0_4.jpg"
+      }
+    },
+    {
+      "posicao": 36,
+      "id": 5245160,
+      "titulo": "Flask Bootcamp - Crie Aplicações do Zero com o Flask",
+      "subtitulo": "Desenvolva Diversas Aplicações com Python, Flask, Flask-Login, Flask-Forms, SQL-Alchemy com o Deploy no Render",
+      "url": "https://www.udemy.com/course/flask-bootcamp-crie-aplicacoes-do-zero-com-o-flask/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 103,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/36_flask-bootcamp-crie-aplicacoes-do-zero-com-o-flask.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/5245160_e4d5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/5245160_e4d5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/5245160_e4d5.jpg"
+      }
+    },
+    {
+      "posicao": 37,
+      "id": 6972121,
+      "titulo": "Governança de Dados: Fundamentos e Práticas",
+      "subtitulo": "Entenda conceitos, papéis, qualidade, conformidade e metadados na Governança de Dados",
+      "url": "https://www.udemy.com/course/governanca-de-dados-fundamentos-e-praticas/",
+      "idioma": "pt_PT",
+      "nota": 4.6,
+      "avaliacoes": 71,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/37_governanca-de-dados-fundamentos-e-praticas.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6972121_e23d_2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6972121_e23d_2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6972121_e23d_2.jpg"
+      }
+    },
+    {
+      "posicao": 38,
+      "id": 6117511,
+      "titulo": "Inteligência Artifical Aplicada em Python",
+      "subtitulo": "Aprenda a Usar Pillow, OpenCV, MediaPipe, Hugging Face, NLTK, Spacy e muito mais para criar Aplicações Robustas em IA",
+      "url": "https://www.udemy.com/course/python-ia-aplicacoes-em-visao-computacional/",
+      "idioma": "pt_BR",
+      "nota": 4.7,
+      "avaliacoes": 57,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/38_python-ia-aplicacoes-em-visao-computacional.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6117511_e72c_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6117511_e72c_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6117511_e72c_3.jpg"
+      }
+    },
+    {
+      "posicao": 39,
+      "id": 6434525,
+      "titulo": "Dominando o DeepSeek: Integração de IA, App Web e Deploy",
+      "subtitulo": "Explorando Integrações Avançadas: Ollama, LM Studio, Hugging Face, Groq, FastAPI e N8N e App Streamlit com Deploy",
+      "url": "https://www.udemy.com/course/dominando-o-deepseek/",
+      "idioma": "pt_BR",
+      "nota": 4.9,
+      "avaliacoes": 51,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/39_dominando-o-deepseek.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6434525_e580_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6434525_e580_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6434525_e580_3.jpg"
+      }
+    },
+    {
+      "posicao": 40,
+      "id": 7080359,
+      "titulo": "Gestão de Força de Trabalho Híbrida: Humanos e Agentes de IA",
+      "subtitulo": "Aprenda a estruturar equipes híbridas combinando humanos e agentes de IA para aumentar produtividade e eficiência",
+      "url": "https://www.udemy.com/course/gestao-de-forca-de-trabalho-hibrida-humanos-e-agentes-de-ia/",
+      "idioma": "pt_PT",
+      "nota": 4.6,
+      "avaliacoes": 48,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/40_gestao-de-forca-de-trabalho-hibrida-humanos-e-agentes-de-ia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7080359_c89d_2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7080359_c89d_2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7080359_c89d_2.jpg"
+      }
+    },
+    {
+      "posicao": 41,
+      "id": 7029815,
+      "titulo": "OpenClaw: Utilize o Agente de IA com Skills no Telegram",
+      "subtitulo": "Aprenda configurar o OpenClaw / OpenClaw na VPS e utilizar o OpenClaw / OpenClaw no CLI e no Telegram e Diversas Skills",
+      "url": "https://www.udemy.com/course/clawdbot-configure-seu-agente-de-ia-gratis-em-1-hora/",
+      "idioma": "pt_BR",
+      "nota": 4.2,
+      "avaliacoes": 38,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/41_clawdbot-configure-seu-agente-de-ia-gratis-em-1-hora.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7029815_a62b_2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7029815_a62b_2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7029815_a62b_2.jpg"
+      }
+    },
+    {
+      "posicao": 42,
+      "id": 6897875,
+      "titulo": "n8n Rápido e Prático para Automação na Produção de Vídeos",
+      "subtitulo": "n8n Rápido e Prático - Automatize Processos com VPS Hostgator, Fal AI, Sora 2 e Outras Ferramentas!",
+      "url": "https://www.udemy.com/course/n8n-rapido-e-pratico/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 34,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/42_n8n-rapido-e-pratico.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6897875_230a_5.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6897875_230a_5.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6897875_230a_5.jpg"
+      }
+    },
+    {
+      "posicao": 43,
+      "id": 6949949,
+      "titulo": "IA Generativa para Negócios e Líderes Executivos",
+      "subtitulo": "Como aplicar IA Generativa e Agentes de IA para inovar, escalar e liderar no novo mercado digital",
+      "url": "https://www.udemy.com/course/ia-generativa-para-negocios-e-lideres-executivos/",
+      "idioma": "pt_PT",
+      "nota": 4.6,
+      "avaliacoes": 31,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/43_ia-generativa-para-negocios-e-lideres-executivos.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6949949_a5b4_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6949949_a5b4_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6949949_a5b4_3.jpg"
+      }
+    },
+    {
+      "posicao": 44,
+      "id": 6972113,
+      "titulo": "Governança de IA Generativa nas Organizações",
+      "subtitulo": "Lidere a implementação de uma IA responsável através de frameworks de governança, ética e monitoramento contínuo",
+      "url": "https://www.udemy.com/course/governanca-de-ia-generativa-nas-organizacoes/",
+      "idioma": "pt_PT",
+      "nota": 4.6,
+      "avaliacoes": 30,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/44_governanca-de-ia-generativa-nas-organizacoes.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6972113_edcc.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6972113_edcc.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6972113_edcc.jpg"
+      }
+    },
+    {
+      "posicao": 45,
+      "id": 6897871,
+      "titulo": "Dominando o Vertex AI: Machine Learning, RAG e Vertex Studio",
+      "subtitulo": "Aprenda a criar e otimizar modelos de IA utilizando as ferramentas avançadas do Vertex AI",
+      "url": "https://www.udemy.com/course/dominando-o-vertex-ai/",
+      "idioma": "pt_PT",
+      "nota": 4.3,
+      "avaliacoes": 19,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/45_dominando-o-vertex-ai.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6897871_b6a2_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6897871_b6a2_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6897871_b6a2_3.jpg"
+      }
+    },
+    {
+      "posicao": 46,
+      "id": 6767235,
+      "titulo": "Kestra e Python Rápido - Automação na Prática",
+      "subtitulo": "Aprenda a integrar Kestra e Python para criar automações completas com Docker, APIs, triggers e CRON.",
+      "url": "https://www.udemy.com/course/kestra-e-python-rapido-automacao-na-pratica/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 18,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/46_kestra-e-python-rapido-automacao-na-pratica.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6767235_ebf5_3.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6767235_ebf5_3.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6767235_ebf5_3.jpg"
+      }
+    },
+    {
+      "posicao": 47,
+      "id": 6528253,
+      "titulo": "LlamaIndex : Crie Agentes de IA e Apps com LLMs",
+      "subtitulo": "Criação de Agentes de IA, Chatbots, Análise de Dados, Assistente de Banco de Dados com LlamaIndex na Prática",
+      "url": "https://www.udemy.com/course/llamaindex-crie-agentes-de-ia-e-apps-com-llms/",
+      "idioma": "pt_BR",
+      "nota": 4.5,
+      "avaliacoes": 18,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/47_llamaindex-crie-agentes-de-ia-e-apps-com-llms.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6528253_5612_6.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6528253_5612_6.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6528253_5612_6.jpg"
+      }
+    },
+    {
+      "posicao": 48,
+      "id": 6528341,
+      "titulo": "OpenAI com Python: GPT, Assistants, DALLE, Vision e Whisper",
+      "subtitulo": "Explorando a API da OpenAI: Desenvolvendo Aplicações com GPT, Assistentes Virtuais, DALLE, Vision e Whisper e TTS",
+      "url": "https://www.udemy.com/course/openai-com-python-gpt-assistants-dalle-vision-e-whisper/",
+      "idioma": "pt_BR",
+      "nota": 4.3,
+      "avaliacoes": 15,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/48_openai-com-python-gpt-assistants-dalle-vision-e-whisper.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6528341_4406_8.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6528341_4406_8.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6528341_4406_8.jpg"
+      }
+    },
+    {
+      "posicao": 49,
+      "id": 7036993,
+      "titulo": "Responsible AI&AI Ethics: IA Ética para Negócios e Sociedade",
+      "subtitulo": "Entenda os princípios de IA responsável, ética para criar soluções confiáveis e alinhadas às boas práticas globais.",
+      "url": "https://www.udemy.com/course/responsible-ai-e-ai-ethics-ia-etica-para-negocios-e-sociedade/",
+      "idioma": "pt_PT",
+      "nota": 4.6,
+      "avaliacoes": 9,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/49_responsible-ai-e-ai-ethics-ia-etica-para-negocios-e-sociedade.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7036993_eef2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7036993_eef2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7036993_eef2.jpg"
+      }
+    },
+    {
+      "posicao": 50,
+      "id": 7350813,
+      "titulo": "Jev (TypeSafe): O Modelo de Decisão para seus LLMs",
+      "subtitulo": "Do OpenRouter ao código: use o modelo de decisão da TypeSafe para rotear LLMs, validar contratos e corrigir tarefas",
+      "url": "https://www.udemy.com/course/jev-typesafe-o-modelo-de-decisao-para-seus-llms/",
+      "idioma": "pt_BR",
+      "nota": 4.9,
+      "avaliacoes": 4,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/50_jev-typesafe-o-modelo-de-decisao-para-seus-llms.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7350813_2be1_4.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7350813_2be1_4.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7350813_2be1_4.jpg"
+      }
+    },
+    {
+      "posicao": 51,
+      "id": 7340507,
+      "titulo": "Segurança Digital na Prática: Proteja-se de Golpes",
+      "subtitulo": "Aprenda a reconhecer ameaças, criar senhas seguras e navegar sem cair em phishing, malware e fraudes online.",
+      "url": "https://www.udemy.com/course/seguranca-digital-na-pratica-proteja-se-de-golpes/",
+      "idioma": "pt_BR",
+      "nota": 4.6,
+      "avaliacoes": 4,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/51_seguranca-digital-na-pratica-proteja-se-de-golpes.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7340507_b523_2.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7340507_b523_2.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7340507_b523_2.jpg"
+      }
+    },
+    {
+      "posicao": 52,
+      "id": 6964205,
+      "titulo": "Guia Prático do Nômade Digital: Trabalho e Viagens",
+      "subtitulo": "Estratégias reais para trabalhar online e explorar o mundo",
+      "url": "https://www.udemy.com/course/guia-pratico-do-nomade-digital-trabalho-e-viagens/",
+      "idioma": "pt_BR",
+      "nota": 5.0,
+      "avaliacoes": 3,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/52_guia-pratico-do-nomade-digital-trabalho-e-viagens.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6964205_2260.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6964205_2260.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6964205_2260.jpg"
+      }
+    },
+    {
+      "posicao": 53,
+      "id": 6575485,
+      "titulo": "MCP Rápido y Práctico: Todo lo que Necesitas Saber en 1 Día",
+      "subtitulo": "Conecta, Implementa: Domina Servidores MCP, Clientes MCP y Herramientas. Desarrolla 3 proyectos completos con OpenAI y M",
+      "url": "https://www.udemy.com/course/mcp-rapido/",
+      "idioma": "es_ES",
+      "nota": 5.0,
+      "avaliacoes": 2,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/53_mcp-rapido.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/6575485_9f44.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/6575485_9f44.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/6575485_9f44.jpg"
+      }
+    },
+    {
+      "posicao": 54,
+      "id": 7286857,
+      "titulo": "Fala a Minha Língua: Negociação Entre Áreas com IA",
+      "subtitulo": "Role plays com IA simulando colegas de outras áreas — treine comunicação entre TI, Marketing, RH e Analytics",
+      "url": "https://www.udemy.com/course/fala-a-minha-lingua-negociacao-entre-areas-com-ia/",
+      "idioma": "pt_BR",
+      "nota": 5.0,
+      "avaliacoes": 1,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/54_fala-a-minha-lingua-negociacao-entre-areas-com-ia.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7286857_8f9f.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7286857_8f9f.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7286857_8f9f.jpg"
+      }
+    },
+    {
+      "posicao": 55,
+      "id": 7434667,
+      "titulo": "Datadog do Zero: Ache o Problema Antes do Cliente",
+      "subtitulo": "Observabilidade e monitoramento de desempenho no Datadog com APM, tags, alertas e notebooks, para quem nunca usou",
+      "url": "https://www.udemy.com/course/datadog-do-zero-observabilidade-e-monitoramento/",
+      "idioma": "pt_BR",
+      "nota": null,
+      "avaliacoes": 0,
+      "origem_da_ordem": "fora do carrossel (ordenado por nº de avaliações)",
+      "imagem": {
+        "arquivo_local": "imagens/55_datadog-do-zero-observabilidade-e-monitoramento.jpg",
+        "750x422": "https://img-c.udemycdn.com/course/750x422/7434667_cf5a.jpg",
+        "480x270": "https://img-c.udemycdn.com/course/480x270/7434667_cf5a.jpg",
+        "240x135": "https://img-c.udemycdn.com/course/240x135/7434667_cf5a.jpg"
+      }
+    }
+  ]
+}
